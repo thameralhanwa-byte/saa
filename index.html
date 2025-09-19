@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PHANTOM ACCESS</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px; /* 1rem = 16px base */
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            font-family: 'JetBrains Mono', monospace;
+            overflow: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+.popup-video {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 1rem;
+    width: 400px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 0.75rem;
+    backdrop-filter: blur(0.5rem);
+    z-index: 1000;
+    box-shadow: 0 0 1.25rem rgba(255,255,255,0.1);
+}
+
+        /* Loading Screen */
+        .loading-screen {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh;
+            background: #000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            animation: fadeOut 0s ease-in-out 5s forwards;
+        }
+
+        .skull-svg {
+            width: 9vw;
+            max-width: 150px;
+            height: 9vw;
+            max-height: 150px;
+            margin-bottom: 2vh;
+            animation: pulseSkull 2s ease-in-out infinite;
+        }
+
+@keyframes pulseSkull {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 1.25vw rgba(255, 255, 255, 0.3);
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 2.5vw rgba(255, 255, 255, 0.8);
+    }
+}
+
+.glitch-text {
+    position: relative;
+    color: #fff;
+    font-size: 2.0rem;
+    font-family: 'Orbitron', monospace;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.19rem;
+    line-height: 1.6;
+}
+
+
+
+
+
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.3; }
+        }
+
+        @keyframes fadeOut {
